@@ -1,0 +1,21 @@
+{
+    "name": "armand-deguzman/interview-1",
+    "version": "1.0.0",
+    "description": "Shipmonk take-home assignment (interview 1).",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Armand de Guzman",
+            "email": "armand.deguzman@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.3"
+    }
+}
